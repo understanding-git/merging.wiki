@@ -1,4 +1,6 @@
-We registered the account *understanding-git* on GitHub. We then temporarily move our SSH-files and create new ones specific to this user.
+We registered the account *understanding-git* on GitHub where we emulate a real workflow in which changes are made on separate branches and are then merged into a branch we call `devel` on which changes are tested before they are merged into `master` for the next release.
+
+We temporarily move our SSH-files and create new ones specific to this user.
 
 ```bash
 mv ~/.ssh/ ~/.ssh_
