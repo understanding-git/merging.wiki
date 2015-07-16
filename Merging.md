@@ -1,6 +1,10 @@
-We registered the account *understanding-git* on GitHub where we emulate a real workflow in which changes are made on separate branches and are then merged into a branch we call `devel` on which changes are tested before they are merged into `master` for the next release.
+## Abstract
 
-We temporarily move our SSH-files and create new ones specific to this user.
+We register the account *understanding-git* on GitHub and create a repository where we emulate a real workflow in which changes are made on separate branches and are then merged into a branch we call `devel` on which changes are tested before they are merged into `master` for the next release of the emulated project.
+
+## Setup
+
+We temporarily move our SSH-files and create new ones specific to the GitHub-user we have made for ourselves.
 
 ```bash
 mv ~/.ssh/ ~/.ssh_
@@ -14,7 +18,7 @@ EOF
 cat ~/.ssh/id_nobody.pub
 ```
 
-We copy-paste the public key into GitHub SSH keys and save. Next we set environment variables to override author and commiter (otherwise specified by `~/.gitconfig`).
+We copy-paste the public key into GitHub SSH keys and save. Next we set environment variables to override author and committer (otherwise specified by `~/.gitconfig`).
 
 ```bash
 export GIT_AUTHOR_NAME="Understanding Git"
@@ -23,7 +27,9 @@ export GIT_COMMITTER_NAME="Understanding Git"
 export GIT_COMMITTER_EMAIL=nobody@localhost
 ```
 
-We create an empty repository on GitHub and then get down to business.
+We create an empty repository on GitHub under the created user, calling the repository *merging*.
+
+## Getting down to business
 
 ```bash
 mkdir -p ~/tmp/merging/
@@ -135,6 +141,6 @@ mv ~/.ssh/ ~/.ssh_nobody
 mv ~/.ssh_/ ~/.ssh
 ```
 
-## Question
+## Questions
 
-On branch `devel`, how can we see all differences to `master` *except* merge-commits of commits which have also been merged into `master`?
+1. On branch `devel`, how can we see all differences to `master` *except* merge-commits of commits which have also been merged into `master`?
