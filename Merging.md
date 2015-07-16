@@ -24,7 +24,8 @@ export GIT_COMMITTER_EMAIL=nobody@localhost
 We create an empty repository on GitHub and then get down to business.
 
 ```bash
-mkdir -p ~/tmp/merging/ ; cd ~/tmp/merging/
+mkdir -p ~/tmp/merging/
+cd ~/tmp/merging/
 git init .
 git remote add origin git@github.com:understanding-git/merging.git
 echo Tomato > fruits_and_vegetables.txt
