@@ -1,8 +1,19 @@
+## Table of Contents
+
+* [Abstract](#abstract)
+* [Setup](#setup)
+* [Getting down to business](#getting-down-to-business)
+* [Questions](#questions)
+
 ## Abstract
+
+[Jump to Table of Contents](#table-of-contents).
 
 We register the account *understanding-git* on GitHub and create a repository where we emulate a real workflow in which changes are made on separate branches and are then merged into a branch we call `devel` on which changes are tested before they are merged into `master` for the next release of the emulated project.
 
 ## Setup
+
+[Jump to Table of Contents](#table-of-contents).
 
 We temporarily move our SSH-files and create new ones specific to the GitHub-user we have made for ourselves.
 
@@ -30,6 +41,8 @@ export GIT_COMMITTER_EMAIL=nobody@localhost
 We create an empty repository on GitHub under the created user, calling the repository *merging*.
 
 ## Getting down to business
+
+[Jump to Table of Contents](#table-of-contents).
 
 ```bash
 mkdir -p ~/tmp/merging/
@@ -142,5 +155,7 @@ mv ~/.ssh_/ ~/.ssh
 ```
 
 ## Questions
+
+[Jump to Table of Contents](#table-of-contents).
 
 1. On branch `devel`, how can we see all differences to `master` *except* merge-commits of commits which have also been merged into `master`?
