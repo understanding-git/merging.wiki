@@ -1,5 +1,3 @@
-# Merging
-
 We registered the account *understanding-git* on GitHub. We then temporarily move our SSH-files and create new ones specific to this user.
 
 ```bash
