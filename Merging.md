@@ -9,7 +9,7 @@
 
 [Jump to Table of Contents](#table-of-contents).
 
-We register the account *understanding-git* on GitHub and create a repository where we emulate a real workflow in which changes are made on separate branches and are then merged into a branch we call `devel` on which changes are tested before they are merged into `master` for the next release of the emulated project.
+We register the account *understanding-git* on GitHub and create a repository where we emulate a real workflow in which changes are made on separate branches and are then merged into a branch we call `devel` on which changes would be tested before they were to be merged into `master` for the next release of the emulated project.
 
 ## Setup
 
